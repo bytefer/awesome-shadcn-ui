@@ -32,6 +32,7 @@ Find the best open-source alternatives to popular software - <a href='https://ww
 | Convex SaaS | A production-ready Convex Stack for your next SaaS application with Convex Auth, Stripe, TanStack, Resend, Tailwindcss, and shadcn. | https://github.com/get-convex/convex-saas |
 | Next Money Stripe Starter | Empower your next project with the stack of Next.js 14, Prisma, Supabase, Clerk Auth, Resend, React Email, Shadcn/ui, and Stripe. | https://github.com/virgoone/next-money |
 | MailKite SaaS Starter | Production-ready Next.js 15 SaaS starter: self-contained auth (Google/GitHub OAuth + email/password, no auth vendor), Stripe subscriptions, teams, Postgres/Drizzle, dark-first shadcn/ui. | https://github.com/mailkite/saas-startup |
+| next-vibe | Open source TypeScript SaaS framework (MIT + GPL-3.0 core). One endpoint definition becomes a web page, CLI command, MCP tool, AI tool and cron job. TanStack Start or Next.js, Drizzle, shadcn/ui. | https://github.com/techfreaque/next-vibe |
 
 ## UI Libs
 | Name | Description | Link |
