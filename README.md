@@ -258,6 +258,7 @@ Find the best open-source alternatives to popular software - <a href='https://ww
 |------|-------------|------|
 | Animata | Bring your site to life with easy to use animation & interaction code. Copy. Paste. Animate. | https://github.com/codse/animata |
 | Motionvariants | A collection of handmade Framer Motion variants made for your next project. | https://github.com/chrisabdo/motionvariants |
+| MicroKit UI | 59 accessible React and Tailwind microinteraction components (buttons, tabs, inputs, number fields, checkboxes, menus) in a free, MIT-licensed shadcn registry. Install one with `npx shadcn@latest add @microkit/<id>`; an agent skill adds them where a UI gives no feedback. | https://github.com/henriquegpb/microkit |
 
 ## Design System
 | Name | Description | Link |
