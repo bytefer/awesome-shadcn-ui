@@ -178,6 +178,7 @@ Find the best open-source alternatives to popular software - <a href='https://ww
 | Recursive Dnd Kanban Board | Recursively-generated drag and drop Accessible kanban board implementing using Next.js, @dnd-kit, Tailwind CSS and shadcn/ui | https://github.com/mehrdadrafiee/recursive-dnd-kanban-board |
 | Clerk Elements | Composable components that can be used to build custom UIs on top of Clerk's APIs. | https://clerk.com/docs/customization/elements/examples/shadcn-ui |
 | Simplekit | Responsive connect wallet and account component built on top of Wagmi and shadcn/ui. | https://github.com/vaunblu/SimpleKit |
+| QRdx | QR code components for shadcn/ui from the @qrdx registry: a styled code, a card, a download menu, a share dialog, a generator, a scanner, and Wi-Fi and vCard codes. | https://qrdx.dev/docs/developers/shadcn |
 
 ## Colors And Customizations
 | Name | Description | Link |
