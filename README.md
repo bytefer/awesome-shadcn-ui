@@ -258,6 +258,7 @@ Find the best open-source alternatives to popular software - <a href='https://ww
 |------|-------------|------|
 | Animata | Bring your site to life with easy to use animation & interaction code. Copy. Paste. Animate. | https://github.com/codse/animata |
 | Motionvariants | A collection of handmade Framer Motion variants made for your next project. | https://github.com/chrisabdo/motionvariants |
+| Motionmart Free | Animated command palette, search and AI chat components, a 3D landing page, a website kit and two app UI kits in React, Vue 3 and HTML, MIT licensed. Every item installs with the shadcn CLI. | https://github.com/HubbaishRana/motionmart-free |
 
 ## Design System
 | Name | Description | Link |
