@@ -265,6 +265,7 @@ Find the best open-source alternatives to popular software - <a href='https://ww
 | Craft Design System | Design system for building websites FAST! Uses Next.js, Tailwind, React, Typescript, and shadcn/ui. | https://github.com/brijr/craft |
 | Storybook Shadcn UI | Every component recreated in Figma. | https://github.com/JheanAntunes/storybook-shadcn |
 | Fellipeutaka/ui | All shadcn/ui components registered in the storybook by JheanAntunes | https://github.com/fellipeutaka/ui |
+| Kairos | Open-source design system for React, Next.js and Tailwind: 400+ accessible components, design tokens, shadcn-compatible registry, CLI and a local MCP server for coding agents. | https://github.com/miquelgomis/kairos-ds |
 
 ## Platforms
 | Name | Description | Link |
