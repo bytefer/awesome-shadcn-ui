@@ -65,6 +65,7 @@ Find the best open-source alternatives to popular software - <a href='https://ww
 | UIAble | UIAble is built on top of shadcn/ui with a vivid design system, production-ready open-source React components, and complete code ownership. | https://github.com/codedthemes/uiable |
 | AI Canvas | Animated React components and UI blocks built with TypeScript, Tailwind CSS and Framer Motion. Free library is MIT and installs through the shadcn CLI; many components ship with an AI remix prompt. | https://aicanvas.me |
 | ReUI | Design-forward shadcn kit for interfaces that stand out. 1000+ free patterns! | https://reui.io/?utm_source=awesome-shadcn-bytefer&utm_medium=directory&utm_campaign=reui-nov26 |
+| Glacia | Open-source Liquid Glass shadcn registry (@glacia) — 100 React web components you copy and own, with real optical refraction in every browser (MIT; paid templates are separate). | https://glacia.binyamfeyissa.dev |
 
 ## Templates
 | Name | Description | Link |
