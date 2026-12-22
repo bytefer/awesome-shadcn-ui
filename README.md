@@ -192,6 +192,7 @@ Find the best open-source alternatives to popular software - <a href='https://ww
 | Dizzy | Customize font, icons, colors, spacing, radii, and shadows. | https://dizzy.systems/ |
 | Ewgenius/ui | Create custom themes for shadcn/ui effortlessly using vibrant palettes from Radix Colors. | https://ui.ewgenius.me/shadcn-radix-colors |
 | Zippy Shadcn UI Theme Generator. | Easily create custom themes from a single colour that you can copy and paste into your apps. | https://zippystarter.com/tools/shadcn-ui-theme-generator |
+| Overprint | An installable shadcn/ui theme with light and dark variables for data tables, charts and sidebars. | https://github.com/vincentkoc/overprint/tree/9e65fba5344d78866e64c0c02e847a235d157912/themes/shadcn |
 
 ## Tools
 | Name | Description | Link |
