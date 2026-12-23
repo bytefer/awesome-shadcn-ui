@@ -252,6 +252,7 @@ Find the best open-source alternatives to popular software - <a href='https://ww
 | Swift | Swift port of shadcn/ui | https://github.com/Mobilecn-UI/swiftcn-ui |
 | Shadcn Kotlin | Kotlin port of shadcn/ui | https://github.com/dead8309/shadcn-kotlin |
 | Franken UI | HTML-first,framework-agnostic,beautifully designed components that you can truly copy and paste into your site. Accessible. Customizable. Open Source. | https://www.franken-ui.dev/ |
+| Kui | Compose Multiplatform components copied into your project as Kotlin source by one command — the shadcn/ui copy-and-own model, not a port of shadcn/ui. | https://kui.tszones.com |
 
 ## Animations
 | Name | Description | Link |
