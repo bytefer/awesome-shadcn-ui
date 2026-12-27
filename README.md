@@ -257,6 +257,7 @@ Find the best open-source alternatives to popular software - <a href='https://ww
 | Name | Description | Link |
 |------|-------------|------|
 | Animata | Bring your site to life with easy to use animation & interaction code. Copy. Paste. Animate. | https://github.com/codse/animata |
+| Copia | Open-source shadcn registry of animated React components that recreate well-known interfaces (Dynamic Island, Vercel's toolbar tooltip, progressive blur), each in a single file and credited to its original creator, installable with npx shadcn add @copia/<name>, with agent skills that copy new components. | https://copiaui.dev |
 | Motionvariants | A collection of handmade Framer Motion variants made for your next project. | https://github.com/chrisabdo/motionvariants |
 
 ## Design System
