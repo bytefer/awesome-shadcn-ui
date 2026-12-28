@@ -265,6 +265,7 @@ Find the best open-source alternatives to popular software - <a href='https://ww
 | Craft Design System | Design system for building websites FAST! Uses Next.js, Tailwind, React, Typescript, and shadcn/ui. | https://github.com/brijr/craft |
 | Storybook Shadcn UI | Every component recreated in Figma. | https://github.com/JheanAntunes/storybook-shadcn |
 | Fellipeutaka/ui | All shadcn/ui components registered in the storybook by JheanAntunes | https://github.com/fellipeutaka/ui |
+| VibeFather Design Styles | 80 curated design style systems with free Google Labs DESIGN.md, W3C DTCG JSON, Tailwind v4, and shadcn registry themes, paired with playable UI components and 60fps motion effects. | https://vibefather.ai/styles |
 
 ## Platforms
 | Name | Description | Link |
