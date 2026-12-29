@@ -259,6 +259,7 @@ Find the best open-source alternatives to popular software - <a href='https://ww
 |------|-------------|------|
 | Animata | Bring your site to life with easy to use animation & interaction code. Copy. Paste. Animate. | https://github.com/codse/animata |
 | Motionvariants | A collection of handmade Framer Motion variants made for your next project. | https://github.com/chrisabdo/motionvariants |
+| Loading | A free gallery of loading animations drawn from mathematics, nature and mechanical drawings, installable in a shadcn project as registry components. | https://github.com/lucas-project/omt-loaders |
 
 ## Design System
 | Name | Description | Link |
