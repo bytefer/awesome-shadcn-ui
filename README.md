@@ -178,6 +178,7 @@ Find the best open-source alternatives to popular software - <a href='https://ww
 | Recursive Dnd Kanban Board | Recursively-generated drag and drop Accessible kanban board implementing using Next.js, @dnd-kit, Tailwind CSS and shadcn/ui | https://github.com/mehrdadrafiee/recursive-dnd-kanban-board |
 | Clerk Elements | Composable components that can be used to build custom UIs on top of Clerk's APIs. | https://clerk.com/docs/customization/elements/examples/shadcn-ui |
 | Simplekit | Responsive connect wallet and account component built on top of Wagmi and shadcn/ui. | https://github.com/vaunblu/SimpleKit |
+| InstaBids Home Calculators | Zero-cookie shadcn/ui residential home-project sizing calculators and OHQS bilingual scope forms (11 registry items, physical quantities only). | https://instabids.ai/us/calculators |
 
 ## Colors And Customizations
 | Name | Description | Link |
