@@ -266,6 +266,7 @@ Find the best open-source alternatives to popular software - <a href='https://ww
 | Craft Design System | Design system for building websites FAST! Uses Next.js, Tailwind, React, Typescript, and shadcn/ui. | https://github.com/brijr/craft |
 | Storybook Shadcn UI | Every component recreated in Figma. | https://github.com/JheanAntunes/storybook-shadcn |
 | Fellipeutaka/ui | All shadcn/ui components registered in the storybook by JheanAntunes | https://github.com/fellipeutaka/ui |
+| Pegasus Design System | Paid design system with a 1,540-component Figma library and matching React code built on shadcn/ui, Base UI and Tailwind CSS. Public Storybook. | https://www.pegasusdesignsystem.com |
 
 ## Platforms
 | Name | Description | Link |
