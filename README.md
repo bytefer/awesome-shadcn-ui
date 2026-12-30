@@ -66,6 +66,7 @@ Find the best open-source alternatives to popular software - <a href='https://ww
 | AI Canvas | Animated React components and UI blocks built with TypeScript, Tailwind CSS and Framer Motion. Free library is MIT and installs through the shadcn CLI; many components ship with an AI remix prompt. | https://aicanvas.me |
 | ReUI | Design-forward shadcn kit for interfaces that stand out. 1000+ free patterns! | https://reui.io/?utm_source=awesome-shadcn-bytefer&utm_medium=directory&utm_campaign=reui-nov26 |
 | Patine | React Native components for iOS, Android and web with a shadcn-style API. MIT core, paid Pro. | https://patine.dev |
+| SnapUI | shadcn registry of 104 React + Tailwind blocks for SaaS and AI interfaces, 19 free under MIT, paid Pro tier. | https://snapui.dev/ |
 
 ## Templates
 | Name | Description | Link |
