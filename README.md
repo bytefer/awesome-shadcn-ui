@@ -259,6 +259,7 @@ Find the best open-source alternatives to popular software - <a href='https://ww
 |------|-------------|------|
 | Animata | Bring your site to life with easy to use animation & interaction code. Copy. Paste. Animate. | https://github.com/codse/animata |
 | Motionvariants | A collection of handmade Framer Motion variants made for your next project. | https://github.com/chrisabdo/motionvariants |
+| SmoothUI | Animated React components for shadcn/ui, built with Motion and Tailwind CSS. Free and MIT, installs through the shadcn CLI. | https://github.com/educlopez/smoothui |
 
 ## Design System
 | Name | Description | Link |
